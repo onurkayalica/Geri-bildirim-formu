@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>🍫 Tatlı Bir Sürpriz</title>
+</head>
+<body style="text-align:center; font-family:Arial; background:#fff3e0;">
+    <h1>🍫 Sana küçük bir çikolata sürprizi!</h1>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Chocolate_%28blue_background%29.jpg"
+         alt="Çikolata"
+         style="max-width:90%; border-radius:15px;">
+    <p>Afiyet olsun 😄</p>
+</body>
+</html>
